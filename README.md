@@ -55,7 +55,7 @@ Pages are rendered on the server and cached; rich text is Markdown with GitHub's
 
 ## Connect it with an AI agent
 
-Instead of the steps above, an AI coding tool can do them. Open your copy of this repository in Claude Code, Cursor, Codex or another agent that can edit its files. In Mapled, open the project, then project settings (the gear in the project's header) → **Integrations** → **Connect with AI**, copy the prompt and paste it into the agent's chat. The agent runs `npx -y @mapled/cli connect` and you press **Authorize** in the browser. The button shows while no AI client is connected to the project; with one connected already, ask the agent to run that command in the repository.
+Instead of the steps above, an AI coding tool can do them. Open your copy of this repository in Claude Code, Grok Build, Codex or another agent that can edit its files. In Mapled, open the project, then project settings (the gear in the project's header) → **Integrations** → **Connect with AI**, copy the prompt and paste it into the agent's chat. The agent runs `npx -y @mapled/cli connect` and you press **Authorize** in the browser. The button shows while no AI client is connected to the project; with one connected already, ask the agent to run that command in the repository.
 
 For a project made from a template Mapled gives the agent a short way: it puts the delivery key in place, deploys the site, saves the revalidation webhook and checks the result. It doesn't propose a setup plan, because the template's collections are already in the project. One step stays yours: the **Signing secret** of the webhook (step 2 of [Deploy](#deploy)), which the agent never sees.
 
